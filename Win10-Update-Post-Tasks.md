@@ -16,3 +16,13 @@ Choose when updates are installed -> Semi-Annual Channel (Deferred install, safe
 Defer updates to maximum (Set to 8 currently)
 
 Pause Updates On (Delays updates even further)
+### Other Settings
+Settings -> Devices -> Autoplay -> Set it all off
+
+Settings -> Cortana -> Set it all off
+
+Setting -> Privacy -> Set it all off
+
+Setting -> Account -> Your Info -> Disable Login
+
+Settings -> Ease of Access -> Keyboard -> Disable Sticky Keys
