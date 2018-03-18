@@ -1,3 +1,5 @@
+Did this after Win10 1709 (OS Build 16299.309) Install
+
 ### Disable Error Reporting
 Open regedit.exe navigate to:
 
