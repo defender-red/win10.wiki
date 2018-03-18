@@ -7,3 +7,12 @@ Find the value named "Disabled" or add a new DWORD value with this name if it do
 
 This will now reflect in the "Security and Maintenance Screen" where error reporting is now set to "off"
 ![Disable Error Reporting](https://raw.githubusercontent.com/defender-red/win10/master/images/Win10-Error-Reporting-Off.gif)
+
+### Advance Option Settings in Windows Update
+Updating computers when updates are available has never been a good idea. So let the others do their updates and when there is sufficient time elapse then they are safer to install.
+
+Choose when updates are installed -> Semi-Annual Channel (Deferred install, safer)
+
+Defer updates to maximum (Set to 8 currently)
+
+Pause Updates On (Delays updates even further)
