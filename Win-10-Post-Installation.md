@@ -10,6 +10,13 @@ disable via firewall
  	windows Problem Reporting
  	C:\windows\system32\wermgr.exe
 
+### Power Option
+On the MacPro this option causes the computer to have to be booted twice to start. The first boot fails because its trying to do a fast boot, then on second reboot it goes into normal boot. So this option cause computer to always go into normal boot.
+
+Control Panel\All Control Panel Items\Power Options\System Settings
+
+Turn off fast startup
+
 ### Performance Options (Visual Effects)
 	Adjust for best performnce and then select only Smooth Edges of Screen Fonts
 
