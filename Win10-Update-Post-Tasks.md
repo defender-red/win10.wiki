@@ -19,6 +19,16 @@ Defer updates to maximum (Set to 8 currently)
 
 Pause Updates On (Delays updates even further)
 ### Other Settings
+Settings -> System -> Multitasking -> Turn snap off
+
+Settings -> System -> Power & Sleep (10 minutes is way to low for screen save)
+
+Settings -> System -> Projecting to TV -> Turn off, don't need an attack vector
+
+Settings -> System -> Shared Experience -> Turn off
+
+Settings -> System -> Remote Desktop -> Turn off
+
 Settings -> Devices -> Autoplay -> Set it all off
 
 Settings -> Cortana -> Set it all off
