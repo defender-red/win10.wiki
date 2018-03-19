@@ -7,7 +7,7 @@ Open regedit.exe navigate to:
 
 Find the value named "Disabled" or add a new DWORD value with this name if it doesn't exist. The default value of this key is 0. Double click it to edit, change the value to 1 and save.
 
-This will now reflect in the "Security and Maintenance Screen" where error reporting is now set to "off"
+This will now reflect in the "Security and Maintenance Screen" where "Report Problems" is now set to "off"
 ![Disable Error Reporting](https://raw.githubusercontent.com/defender-red/win10/master/images/Win10-Error-Reporting-Off.gif)
 
 ### Advance Option Settings in Windows Update
@@ -30,6 +30,10 @@ Settings -> System -> Shared Experience -> Turn off
 Settings -> System -> Remote Desktop -> Turn off
 
 Settings -> Devices -> Autoplay -> Set it all off
+
+Settings -> Network & Internet -> Wi-Fi -> Turn off paid plans, recommended, hotspots
+
+Settings -> Personalization -> Taskbar -> Select icons that appear on taskbar -> disable irrelevant ones
 
 Settings -> Cortana -> Set it all off
 
