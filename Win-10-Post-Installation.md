@@ -57,3 +57,8 @@ Unpin all the tiles on Start Menu so that Tile section will not show (Skinnier S
     Settings -> Privacy -> Speech,inking & typing -> Get to know me (Ensure its off)
 
     Settings -> Privacy -> Location (Turn all off)
+
+### Disable Windows telementary
+`HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DataCollection`
+
+There you need to create a new a 32-bit DWORD value named AllowTelemetry and set it to 0
