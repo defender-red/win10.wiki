@@ -32,7 +32,7 @@ Settings -> Ease of Access -> Keyboard -> Disable Sticky Keys
 ### Power Option
 On the MacPro this option causes the computer to have to be booted twice to start. The first boot fails because its trying to do a fast boot, then on second reboot it goes into normal boot. So this option cause computer to always go into normal boot.
 
-Control Panel\All Control Panel Items\Power Options\System Settings
+Control Panel\All Control Panel Items\Power Options\Choose what the power buttons do
 
 Turn off fast startup
 
