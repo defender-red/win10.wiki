@@ -62,3 +62,10 @@ Unpin all the tiles on Start Menu so that Tile section will not show (Skinnier S
 `HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DataCollection`
 
 There you need to create a new a 32-bit DWORD value named AllowTelemetry and set it to 0
+
+Also disable the following services
+
+    Diagnostics Tracking Service
+
+    dmwappushsvc
+
