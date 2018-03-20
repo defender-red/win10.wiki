@@ -9,9 +9,7 @@ To See other apps that might need stripping
 
 `Get-AppxPackage | Select Name, PackageFullName`
 
-Some I deleted
-
-`Get-AppxPackage *Microsoft.MSPaint_4* -AllUsers | Remove-AppxPackage`
+Some I deleted...
 
 `Get-AppxPackage *Microsoft.MicrosoftStickyNotes* -AllUsers | Remove-AppxPackage`
 
@@ -22,8 +20,6 @@ Some I deleted
 `Get-AppxPackage *Microsoft.FlightDashboard* -AllUsers | Remove-AppxPackage`
 
 `Get-AppxPackage *Microsoft.WindowsCalculator* -AllUsers | Remove-AppxPackage`
-
-`Get-AppxPackage *Microsoft.Advertising* -AllUsers | Remove-AppxPackage`
 
 `Get-AppxPackage *BookviserInc.BookviserReader* -AllUsers | Remove-AppxPackage`
 
@@ -36,6 +32,11 @@ Some I deleted
 `Get-AppxPackage *Microsoft.MSPaint* -AllUsers | Remove-AppxPackage`
 
 `Get-AppxPackage *Microsoft.Wallet* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.OneConnect* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.Print3D* -AllUsers | Remove-AppxPackage`
+
 
 ### Disable Error Reporting
 Open regedit.exe navigate to:
