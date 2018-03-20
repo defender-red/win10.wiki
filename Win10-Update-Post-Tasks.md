@@ -1,5 +1,14 @@
 Did this after Win10 1709 (OS Build 16299.309) Install
 
+### Group Policy Edits
+Disable Windows Defender realtime scanner
+
+`gpedit.msc` starts group policy editor
+
+Computer Configuration\Administrative Templates\Windows Components\Windows Defender Antivirus
+
+Turn off windows Defender Antivirus <- Don't need it, don't do risky stuff, then no point
+
 ### Remove MS App I don't use
 In Powershell admin mode
 
