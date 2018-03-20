@@ -1,5 +1,28 @@
 Did this after Win10 1709 (OS Build 16299.309) Install
 
+### Remove MS Get Help App
+In Powershell admin mode
+
+`Get-AppxPackage *Microsoft.GetHelp* -AllUsers | Remove-AppxPackage`
+
+To See other apps that might need stripping
+
+`Get-AppxPackage | Select Name, PackageFullName`
+
+Some I deleted
+
+`Get-AppxPackage *Microsoft.MSPaint_4* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.MicrosoftStickyNotes* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.XboxApp* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.Messaging* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.FlightDashboard* -AllUsers | Remove-AppxPackage`
+
+
+
 ### Disable Error Reporting
 Open regedit.exe navigate to:
 
