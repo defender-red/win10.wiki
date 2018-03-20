@@ -1,15 +1,15 @@
 Did this after Win10 1709 (OS Build 16299.309) Install
 
-### Remove MS Get Help App
+### Remove MS App I don't use
 In Powershell admin mode
 
-`Get-AppxPackage *Microsoft.GetHelp* -AllUsers | Remove-AppxPackage`
-
-To See other apps that might need stripping
+To See apps that might need stripping
 
 `Get-AppxPackage | Select Name, PackageFullName`
 
-Some I deleted...
+I deleted the following...
+
+`Get-AppxPackage *Microsoft.GetHelp* -AllUsers | Remove-AppxPackage`
 
 `Get-AppxPackage *Microsoft.MicrosoftStickyNotes* -AllUsers | Remove-AppxPackage`
 
