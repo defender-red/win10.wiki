@@ -21,7 +21,21 @@ Some I deleted
 
 `Get-AppxPackage *Microsoft.FlightDashboard* -AllUsers | Remove-AppxPackage`
 
+`Get-AppxPackage *Microsoft.WindowsCalculator* -AllUsers | Remove-AppxPackage`
 
+`Get-AppxPackage *Microsoft.Advertising* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *BookviserInc.BookviserReader* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.Microsoft3DViewer* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.Avatars* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.XboxSpeechToTextOverlay* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.MSPaint* -AllUsers | Remove-AppxPackage`
+
+`Get-AppxPackage *Microsoft.Wallet* -AllUsers | Remove-AppxPackage`
 
 ### Disable Error Reporting
 Open regedit.exe navigate to:
